@@ -1,0 +1,89 @@
+/* Bai 07 - Trang chuong trinh khuyen mai dau goi Double Rich */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EDEDED;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #333333;
+    padding: 32px 20px;
+}
+
+/* Khung trang: rong 860px, nen trang, do bong sau */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dai tieu de chinh: nen do tuom, chu trang, can giua */
+header {
+    background: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+/* Dai tieu de phu: nen hong nhat, chu do tuom dam */
+.dai-phu {
+    background: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+
+/* Bo cuc 2 cot bang Grid: cot 1 | vach 1px | cot 2 */
+.than {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+}
+
+.cot-trai,
+.cot-phai {
+    padding: 18px 20px;
+}
+
+/* Vach phan cach doc o giua */
+.vach {
+    background: #E5C6CC;
+}
+
+/* Anh san pham noi goc phai tren cua cot 1 */
+.anh-sp {
+    float: right;
+    width: 42%;
+    margin: 0 0 12px 16px;
+}
+
+h2 {
+    color: #C8102E;
+    font-size: 16px;
+    margin: 14px 0 6px;
+    clear: none;
+}
+
+/* Danh dau vuong nho truoc tieu de muc */
+h2::before {
+    content: "\25A1";
+    margin-right: 6px;
+}
+
+ul {
+    margin-left: 22px;
+}
+
+li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
