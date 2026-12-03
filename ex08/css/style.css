@@ -1,0 +1,135 @@
+/* Bai 08 - Cong thong tin chuyen muc "Ai? Cai gi? O dau?" */
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #E8EDF2;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #333333;
+    padding: 28px 20px;
+}
+
+.khung {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+header {
+    padding: 16px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+h1 {
+    color: #1668C1;
+    font-size: 22px;
+}
+
+/* Bo cuc: sidebar 210px + noi dung 1fr */
+.bocuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+/* Menu doc ben trai */
+.menu {
+    background: #F2F7FC;
+    padding: 16px 18px;
+    border-right: 1px solid #DCE6F1;
+}
+
+.nhan {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7A8899;
+    margin-bottom: 8px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 8px;
+}
+
+.menu a {
+    color: #1668C1;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.noi-dung {
+    padding: 16px 20px;
+}
+
+/* Thanh tieu de chuyen muc: nen xanh, chu trang */
+.bar {
+    background: #1668C1;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 6px 10px;
+    margin: 18px 0 0;
+}
+
+section:first-child .bar {
+    margin-top: 0;
+}
+
+/* Bai viet: anh thu nho noi goc phai, tieu de + tom tat ben trai */
+article {
+    padding: 12px 0;
+    border-bottom: 1px solid #E4EAF1;
+    overflow: hidden;
+}
+
+article img {
+    float: right;
+    width: 140px;
+    margin: 0 0 8px 14px;
+}
+
+h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+h3 a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+h3 a:hover {
+    text-decoration: underline;
+}
+
+article p {
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* Lien ket "Ve dau trang" o cuoi chuyen muc */
+.lenh-dau {
+    text-align: right;
+    font-size: 13px;
+    padding: 8px 0 4px;
+}
+
+.lenh-dau a {
+    color: #7A8899;
+}
