@@ -1,0 +1,130 @@
+/* Bai 10 - Bieu mau lien he khach hang (HTML5 Form) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F1F5F9;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #333333;
+    padding: 32px 20px;
+}
+
+/* Khung the Form: rong 660px, bo goc 12px, do bong */
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+/* Dau the Form: nen xanh co vit #0f766e, chu trang */
+.the-form > header {
+    background: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form > header h1 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.the-form > header p {
+    font-size: 14px;
+    opacity: 0.92;
+}
+
+/* Hang 2 cot: label ben trai, input ben phai */
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 16px 26px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* Hang 3 toan chieu rong: textarea */
+.dong-full {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 16px 26px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.dong-full label {
+    font-weight: 600;
+    color: #0f766e;
+    margin-bottom: 6px;
+}
+
+/* Hang 4: hop kiem + nhan dong y */
+.dong-hop {
+    grid-template-columns: 1fr 3fr;
+    align-items: center;
+}
+
+.dong-hop input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    justify-self: start;
+}
+
+/* Label dung chung cho cac hang */
+.dong label {
+    display: block;
+    font-size: 14px;
+    color: #475569;
+}
+
+.dong-2-cot label {
+    font-weight: 600;
+    color: #0f766e;
+}
+
+.dong input,
+.dong select,
+.dong textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.dong textarea {
+    resize: vertical;
+}
+
+/* Cuoi the Form: 2 nut bam */
+.the-form > footer {
+    display: flex;
+    gap: 12px;
+    padding: 16px 26px;
+    background: #F8FAFC;
+}
+
+.the-form > footer button {
+    padding: 8px 18px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.the-form > footer button[type="submit"] {
+    background: #0f766e;
+    color: #FFFFFF;
+    border-color: #0f766e;
+}
+
+.the-form > footer button[type="reset"] {
+    background: #E2E8F0;
+    color: #0f766e;
+}
