@@ -1,0 +1,65 @@
+/* Bai 11 - Thu vien anh danh thang Viet Nam (figure / figcaption) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0F172A;
+    color: #E2E8F0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    padding: 32px 20px;
+}
+
+/* Khung 1000px, can giua bang */
+.thu-vien {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.thu-vien header {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.thu-vien h1 {
+    font-size: 28px;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+}
+
+.thu-vien header p {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* Luoi 3 cot x 2 hang, gap 18px */
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* figure co le 40px mac dinh => phai xoa */
+figure {
+    background: #1E293B;
+    border-radius: 10px;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Cat deu moi anh: cao cung 170px, khong meo hinh */
+figure img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+figcaption {
+    padding: 10px 12px;
+    color: #94A3B8;
+    font-size: 13px;
+}
