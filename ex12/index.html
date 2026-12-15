@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>In lich to theo ngay thang nam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="khung-bai">
+        <div class="to-lich" id="ket-qua">
+            <div class="nam" id="hien-nam">2026</div>
+            <div class="thang" id="hien-thang">Tháng 12</div>
+            <div class="ngay" id="hien-ngay">24</div>
+            <div class="thu" id="hien-thu">Thứ Năm</div>
+        </div>
+
+        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+
+        <form id="form-lich">
+            <div class="ot">
+                <label for="nhap-ngay">Ngày</label>
+                <input id="nhap-ngay" type="number" value="24" min="1" max="31">
+            </div>
+            <div class="ot">
+                <label for="nhap-thang">Tháng</label>
+                <input id="nhap-thang" type="number" value="12" min="1" max="12">
+            </div>
+            <div class="ot">
+                <label for="nhap-nam">Năm</label>
+                <input id="nhap-nam" type="number" value="2026" min="1900" max="2200">
+            </div>
+            <button type="submit">In lịch</button>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

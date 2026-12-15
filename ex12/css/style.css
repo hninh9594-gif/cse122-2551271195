@@ -1,0 +1,115 @@
+/* Bai 12 - Ung dung In lich to theo Ngay / Thang / Nam */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: #EDE7DA url("../images/nen.gif") repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+/* Khung chinh 420px, nen trang gan khong trong de noi nen */
+.khung-bai {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+    padding: 22px;
+}
+
+/* To lich bloc: 4 dong .nam .thang .ngay .thu */
+.to-lich {
+    border: 1px solid #CCCCCC;
+    background: #FFFFFF;
+    border-radius: 6px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+}
+
+/* Loi chao theo gio: nghieng, do */
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    margin: 16px 0;
+}
+
+/* Bieu mau tra cuu: 3 o nhap + nut, xep hang doc */
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.ot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.ot label {
+    font-size: 14px;
+    color: #333333;
+}
+
+.ot input {
+    width: 72px;
+    padding: 6px 8px;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid #B9C6D8;
+    border-radius: 4px;
+    background: #FFFFFF;
+}
+
+#form-lich button {
+    font-size: 15px;
+    color: #FFFFFF;
+    background: #1565C0;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+#form-lich button:hover {
+    background: #0F4C9E;
+}
