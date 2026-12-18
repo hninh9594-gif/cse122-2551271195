@@ -1,0 +1,60 @@
+/* Bai 13 - Dong ho so dien tu thoi gian thuc (setInterval) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: #F1F5F9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.khung-bai {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+/* Khung dong ho nen den (#000000) */
+.dong-ho {
+    background: #000000;
+    padding: 28px 34px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dong-ho img {
+    display: block;
+    width: 64px;
+    height: 104px;
+}
+
+.dong-ho img.hai-cham {
+    width: 28px;
+    height: 104px;
+}
+
+/* Loi chao theo gio he thong */
+.loi-chao {
+    background: #FFFFFF;
+    color: #C62828;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 46px;
+    font-weight: 500;
+    padding: 18px 44px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
