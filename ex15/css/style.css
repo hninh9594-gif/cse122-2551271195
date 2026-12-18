@@ -1,0 +1,105 @@
+/* Bai 15 - Ung dung May tinh bo tui don gian (Calculator) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: #E2E8F0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+/* Vo may tinh: rong 320px, nen #111827, bo goc 16px, bong sau */
+.may-tinh {
+    width: 320px;
+    background: #111827;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Man hinh hien thi: nen xanh reu toi #022c22, chu xanh la sang #4ade80 */
+.man-hinh {
+    background: #022c22;
+    color: #4ade80;
+    font-family: Consolas, "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    min-height: 92px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-break: break-all;
+}
+
+.phep-tinh {
+    font-size: 15px;
+    min-height: 22px;
+    opacity: 0.85;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Ban phim luoi 4 cot x 5 hang */
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.12s ease, transform 0.08s ease;
+}
+
+.nut:hover {
+    filter: brightness(1.12);
+}
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+/* Nut so 0-9 va dau . */
+.nut-so {
+    background: #25313f;
+}
+
+/* Nut so 0 keo dai 2 cot */
+.nut-0 {
+    grid-column: span 2;
+}
+
+/* Nut phep tinh +, -, x, :, %, ( ) */
+.nut-phep {
+    background: #0d6efd;
+}
+
+/* Nut C xoa sach man hinh */
+.nut-xoa {
+    background: #dc2626;
+}
+
+/* Nut = tinh ket qua */
+.nut-bang {
+    background: #16a34a;
+}
