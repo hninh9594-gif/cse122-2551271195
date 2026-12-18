@@ -1,0 +1,85 @@
+/* Bai 14 - Trang chuyen de "6 Ky quan thien nhien Viet Nam" */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: #F4F7F4;
+    color: #333333;
+    padding: 28px 16px;
+}
+
+.khung-trang {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Dai tieu de: nen xanh la #2E7D32, chu vang #FFEB3B */
+header {
+    background: #2E7D32;
+    color: #FFEB3B;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Doan dan nhap: chu xanh dam #1b5e20, nghieng, vien duoi #e0e6df */
+.dan-nhap {
+    color: #1b5e20;
+    font-style: italic;
+    font-size: 14px;
+    padding: 14px 24px;
+    border-bottom: 1px solid #e0e6df;
+}
+
+/* Luoi 6 ky quan: 3 cot x 2 hang, gap 18px */
+.luoi-ky-quan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+/* Moi the ky quan */
+.the {
+    background: #FFFFFF;
+    border: 1px solid #e0e6df;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.the img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid #2E7D32;
+}
+
+.noi-dung-the {
+    padding: 12px 14px 14px;
+}
+
+.noi-dung-the h2 {
+    font-size: 15px;
+    color: #2E7D32;
+    margin-bottom: 6px;
+}
+
+.noi-dung-the p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #444444;
+}
