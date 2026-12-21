@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+.khung-cong {
+    max-width: 1120px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 200px 1fr 180px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+}
+
+/* 1. Vung Banner */
+.vung-banner {
+    grid-area: banner;
+    background-color: #C62828;
+    background-image: linear-gradient(rgba(198, 40, 40, 0.72), rgba(142, 0, 0, 0.78)), url("../images/nen-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.vung-banner .logo {
+    height: 52px;
+    width: auto;
+    border-radius: 6px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.vung-banner h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* 2. Vung Menu doc ben trai */
+.vung-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+    padding: 12px 0;
+}
+
+.vung-menu ul {
+    list-style: none;
+}
+
+.vung-menu li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.vung-menu a {
+    display: block;
+    padding: 12px 16px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: background-color 0.2s, padding-left 0.2s;
+}
+
+.vung-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    padding-left: 20px;
+}
+
+/* 3. Vung Noi dung chinh */
+.vung-main {
+    grid-area: main;
+    padding: 24px 28px;
+}
+
+.vung-main h2 {
+    color: #C62828;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.thanh-muc-nho {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    background-color: #fde68a;
+    color: #1f2937;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.hop-noi-dung {
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 20px 22px;
+    background-color: #FFFFFF;
+}
+
+.hop-noi-dung > p {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.mau-trang {
+    text-align: center;
+    padding: 14px;
+    line-height: 1.7;
+    font-size: 15px;
+    color: #111827;
+}
+
+/* 4. Vung Quang cao ben phai */
+.vung-qc {
+    grid-area: qc;
+    padding: 18px 14px;
+    background-color: #fafafa;
+    border-left: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.vung-qc a {
+    display: block;
+}
+
+.vung-qc img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Responsive: gop ve 1 cot tren thiet bi di dong */
+@media (max-width: 768px) {
+    .khung-cong {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .vung-qc {
+        border-left: none;
+        border-top: 1px solid #e5e7eb;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .vung-qc a {
+        max-width: 180px;
+    }
+}
