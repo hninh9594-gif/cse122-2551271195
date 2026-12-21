@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh — CSS3 & SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Bo loc SVG tao hieu ung gon song (Wave) -->
+    <svg width="0" height="0" class="svg-an" aria-hidden="true">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" result="nhieu" />
+                <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="phong-thi-nghiem">
+        <!-- 13 radio dieu khien thuan CSS (mac dinh chon Gray) -->
+        <input type="radio" name="hieu-ung" id="fx-gray" checked>
+        <input type="radio" name="hieu-ung" id="fx-xray">
+        <input type="radio" name="hieu-ung" id="fx-invert">
+        <input type="radio" name="hieu-ung" id="fx-fliph">
+        <input type="radio" name="hieu-ung" id="fx-flipv">
+        <input type="radio" name="hieu-ung" id="fx-glow">
+        <input type="radio" name="hieu-ung" id="fx-shadow">
+        <input type="radio" name="hieu-ung" id="fx-bold-shadow">
+        <input type="radio" name="hieu-ung" id="fx-dropshadow">
+        <input type="radio" name="hieu-ung" id="fx-blur">
+        <input type="radio" name="hieu-ung" id="fx-wave">
+        <input type="radio" name="hieu-ung" id="fx-mask">
+        <input type="radio" name="hieu-ung" id="fx-alpha">
+
+        <div class="khung-anh">
+            <img class="anh-hoa" src="images/hoahong.gif" alt="Hoa hồng">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <nav class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+            <label for="fx-gray">Gray</label>
+            <label for="fx-xray">Xray</label>
+            <label for="fx-invert">Invert</label>
+            <label for="fx-fliph">FlipH</label>
+            <label for="fx-flipv">FlipV</label>
+            <label for="fx-glow">Glow</label>
+            <label for="fx-shadow">Shadow</label>
+            <label for="fx-bold-shadow">Bold Shadow</label>
+            <label for="fx-dropshadow">DropShadow</label>
+            <label for="fx-blur">Blur</label>
+            <label for="fx-wave">Wave</label>
+            <label for="fx-mask">Mask</label>
+            <label for="fx-alpha">Alpha</label>
+        </nav>
+    </main>
+</body>
+</html>
