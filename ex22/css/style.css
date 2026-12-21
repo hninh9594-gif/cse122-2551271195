@@ -1,0 +1,121 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 16px;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.khung-chinh {
+    width: 100%;
+    max-width: 720px;
+}
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.thanh-dau h1 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* Nut gat hinh vien thuoc 64px x 32px */
+.cong-gat {
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    border: none;
+    background-color: #cbd5e1;
+    padding: 3px;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+body.toi .cong-gat {
+    background-color: #3b82f6;
+}
+
+.nut-tron {
+    display: block;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    transform: translateX(0);
+    transition: transform 0.3s ease;
+}
+
+body.toi .nut-tron {
+    transform: translateX(32px);
+}
+
+/* Danh sach 3 the */
+.danh-sach-the {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.the {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    padding: 18px 22px;
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+    color: var(--nhan);
+    font-size: 16.5px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    transition: color 0.35s ease;
+}
+
+.the p {
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+.the code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13.5px;
+}
+
+.trang-thai {
+    font-size: 13.5px;
+    opacity: 0.85;
+}
